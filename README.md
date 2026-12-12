@@ -22,7 +22,9 @@ If you'd rather use "Add from File" without unzipping the full release, [`outloo
 
 **Mac / web / new Outlook:** select text (or leave nothing selected to rewrite the whole message), click the **Rewrite** button in the ribbon to open the task pane, then click one of the **Rewrite → [Language]** buttons.
 
-First time, open Settings to choose an AI provider, paste your own API key, and set your target language(s).
+First time, open Settings to choose an AI provider, paste your own API key, and set your target language(s). On classic (desktop) Outlook, you can also pick a **Writing style** (Business, Academic, Medical, Engineering, Legal, or Casual) so rewrites match your content's purpose:
+
+![Settings window showing the Writing style dropdown](images/Rewrite_Style_Option.png)
 
 ## Known limitation (Microsoft bug)
 
