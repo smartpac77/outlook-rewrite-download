@@ -4,7 +4,7 @@ Rewrite email text into professional business language using Claude, GPT, Gemini
 
 ## Download
 
-Grab the latest `Rewrite_v1.3.9.0.zip` from the [Releases](../../releases) page and unzip it. Inside:
+Grab the latest `Rewrite_v1.3.10.0.zip` from the [Releases](../../releases) page and unzip it. Inside:
 
 - **Windows-Classic-Outlook/** — classic (desktop) Outlook. Run `setup.exe`.
 - **Mac-Web-NewOutlook/** — Mac Outlook, Outlook on the web, or new Outlook for Windows. See the `INSTALL.txt` inside.
@@ -34,7 +34,7 @@ If this is inconvenient in the meantime, use the **classic (desktop) Outlook** v
 
 ## Pricing
 
-Try it free for 90 days. After that, a lifetime license is just **$1** — one-time payment, no subscription — [buy here](https://payhip.com/b/bGyCq). 30-day money-back guarantee.
+Try it free for 30 days (90-day grandfathered for installs before 2026-12-12). After that, a lifetime license is just **$1** — one-time payment, no subscription — [buy here](https://payhip.com/b/bGyCq). 30-day money-back guarantee.
 
 All proceeds are donated to charities supporting orphans and underprivileged students in Ethiopia and Tanzania.
 
